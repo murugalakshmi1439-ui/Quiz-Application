@@ -1,4 +1,4 @@
-8Quiz Application
+Quiz Application
 
 Using Arrays, Strings and File Handling in C
 
