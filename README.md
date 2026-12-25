@@ -83,3 +83,4 @@ After completing the quiz, the student's score, percentage and performance are d
 
 The following screenshots show the output of the Quiz Application.
 ![Quiz Application Output](IMG-20261225-WA0086.jpg)
+(IMG-20261225-WA0087.jpg)
