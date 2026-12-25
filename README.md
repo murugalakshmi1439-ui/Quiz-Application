@@ -1,4 +1,4 @@
-Quiz Application
+8Quiz Application
 
 Using Arrays, Strings and File Handling in C
 
@@ -82,5 +82,4 @@ After completing the quiz, the student's score, percentage and performance are d
 ## 10. Output Screenshots
 
 The following screenshots show the output of the Quiz Application.
-![Quiz Application Output](IMG-20261225-WA0086.jpg)
-(IMG-20261225-WA0087.jpg)
+![Quiz Application Output](IMG-20261225-WA0086.jpg IMG-20261225-WA0087.jpg)
