@@ -85,4 +85,4 @@ The following screenshots show the output of the Quiz Application.
 ![Quiz Application Output](IMG-20261225-WA0086.jpg)
 
 ![Quiz Application Output]
-(IMG-20261225-WA0087.jpg)
+(IMG-20261225-WA0087.jpg )
